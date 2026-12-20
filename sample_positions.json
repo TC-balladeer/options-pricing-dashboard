@@ -1,0 +1,6 @@
+[
+ {"id":"CALL-ATM","underlying":"INDEX-X","type":"call","spot":100,"strike":100,"years":0.5,"rate":0.03,"dividend":0.01,"volatility":0.25,"quantity":10,"multiplier":100},
+ {"id":"CALL-OTM","underlying":"INDEX-X","type":"call","spot":100,"strike":115,"years":0.5,"rate":0.03,"dividend":0.01,"volatility":0.27,"quantity":-5,"multiplier":100},
+ {"id":"PUT-OTM","underlying":"INDEX-X","type":"put","spot":100,"strike":90,"years":0.75,"rate":0.03,"dividend":0.01,"volatility":0.30,"quantity":8,"multiplier":100},
+ {"id":"PUT-ITM","underlying":"INDEX-X","type":"put","spot":100,"strike":110,"years":1,"rate":0.03,"dividend":0.01,"volatility":0.23,"quantity":-3,"multiplier":100}
+]

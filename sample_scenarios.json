@@ -1,0 +1,11 @@
+[
+ {"id":"BASE","spotPct":0,"volPoints":0,"rateBp":0,"days":0},
+ {"id":"SPOT_DOWN_5","spotPct":-0.05,"volPoints":0,"rateBp":0,"days":0},
+ {"id":"SPOT_UP_5","spotPct":0.05,"volPoints":0,"rateBp":0,"days":0},
+ {"id":"VOL_UP_5","spotPct":0,"volPoints":5,"rateBp":0,"days":0},
+ {"id":"VOL_DOWN_5","spotPct":0,"volPoints":-5,"rateBp":0,"days":0},
+ {"id":"RATES_UP_100","spotPct":0,"volPoints":0,"rateBp":100,"days":0},
+ {"id":"TIME_ELAPSED_30","spotPct":0,"volPoints":0,"rateBp":0,"days":30},
+ {"id":"COMBINED_DOWNSIDE","spotPct":-0.15,"volPoints":10,"rateBp":-100,"days":10},
+ {"id":"COMBINED_UPSIDE","spotPct":0.15,"volPoints":-5,"rateBp":50,"days":10}
+]

@@ -1,0 +1,23 @@
+PASS Standard BSM benchmark: call 10.45058, put 5.57353
+PASS Normal symmetry and midpoint
+PASS Dividend-adjusted put-call parity
+PASS Discounted no-arbitrage bounds
+PASS At expiry: intrinsic value and explicitly undefined Greeks
+PASS Zero vol: discounted deterministic payoff
+PASS Numerical delta agrees with analytic
+PASS Numerical gamma agrees with analytic
+PASS Vega is currency per +1 vol point
+PASS Theta is signed one-calendar-day sensitivity
+PASS Rho is currency per +100 bp
+PASS Implied vol round trips all scenario contracts
+PASS Invalid prices cannot yield implied volatility
+PASS European tree converges to BSM
+PASS American put exhibits early-exercise premium
+PASS Non-dividend American call equals European tree
+PASS American zero-vol tree includes immediate exercise
+PASS Small stress approximation matches exact repricing
+PASS Full stress with time expiry matches payoff
+PASS Portfolio values and signed multipliers reconcile
+PASS Portfolio stress aggregates exact signed position P&L
+PASS Invalid contracts, stress values, mixed underlyings rejected
+22 tests passed.
