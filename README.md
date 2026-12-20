@@ -1,7 +1,7 @@
 # Options Pricing & Risk Dashboard
-**Taha Chouk | Quantitative Finance Lab – Project 02**
+**Taha Chouk | Quantitative Finance Lab - Project 02**
 
-A **Python 3.12** derivatives analytics engine and Matplotlib risk dashboard. Prices European options via Black–Scholes–Merton, values American and European exercise using a Cox–Ross–Rubinstein binomial tree, recovers implied volatility, measures analytical Greeks, and aggregates signed book exposures and stress scenarios.
+A **Python 3.12** derivatives analytics engine and Matplotlib risk dashboard. Prices European options via Black-Scholes-Merton, values American and European exercise using a Cox-Ross-Rubinstein binomial tree, recovers implied volatility, measures analytical Greeks, and aggregates signed book exposures and stress scenarios.
 
 ![Quoted option prices versus models](results/market_quote_chart.svg)
 
@@ -36,7 +36,7 @@ Mean absolute pricing discrepancies: **$0.100838 (BSM)** and **$0.100676 (Americ
 - Bisection-based European implied-volatility solver with 800% search ceiling; reject prices outside strict bounds.
 - NumPy-vectorized recombining CRR tree, with immediate-exercise comparison at each American node.
 - Spot, volatility, rate and time stress tests. Exact repricing vs second-order spot and first-order other Greek approximations.
-- Signed quantity × multiplier portfolio aggregation for one common underlying. The illustrative book and hypothetical scenarios are separate from historical quote examples.
+- Signed quantity � multiplier portfolio aggregation for one common underlying. The illustrative book and hypothetical scenarios are separate from historical quote examples.
 
 ## Use from Python
 
@@ -51,12 +51,17 @@ print(crr(contract, steps=1000, exercise="american"))
 print(stress(contract, {"spotPct": -.05, "volPoints": 5}))
 ```
 
+## Interactive desktop calculator
+
+Launch with `py -3.12 dashboard.py` (Windows) or `python3 dashboard.py` (macOS/Linux). The native Tkinter/Matplotlib interface allows selecting example instruments, changing parameters, repricing, and visualizing sensitivities. No browser or JavaScript is needed. The numerical engine and batch figures were tested; the desktop GUI was import-checked but not interactively QA-tested.
+
 ## Repository guide
 
 | File | Purpose |
 |---|---|
 | `options.py` | Core Python pricing models, IV, Greeks and risk |
 | `run.py` | Reproducible sample analysis, market trial and Matplotlib visualization |
+| `dashboard.py` | Native Python interactive calculator |
 | `test_options.py` | 22 analytic/numerical tests and 4 dated quote checks |
 | `market_data/` | Public historical quote examples with references |
 | `sample_positions.json`, `sample_scenarios.json` | Illustrative option book and shocks |
@@ -66,4 +71,5 @@ print(stress(contract, {"spotPct": -.05, "volPoints": 5}))
 
 ## Scope
 The market sample is intentionally small. Rate and continuous-dividend proxies, American exercise and quote timing may cause differences from vendor marks; the observed IV may itself be derived from market prices. There is no portfolio trading or forecast evaluation. Earlier browser/JavaScript versions remain in Git history; Python is the canonical implementation.
+
 
