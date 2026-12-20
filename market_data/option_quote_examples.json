@@ -1,0 +1,35 @@
+{
+  "provenance": "Four dated public vendor-format quote examples; prices, spot and vendor IV are transcribed as reported, not independently exchange-certified. Sources listed per case. Quotes are not live.",
+  "cases": [
+    {
+      "underlying": "SPY", "quoteDate": "2019-09-10", "quoteTimeET": "16:00", "expiry": "2019-12-20",
+      "spot": 298.09, "strike": 300, "rate": 0.0195,
+      "rateNote": "3-month Treasury constant-maturity rate on quote date (par-yield proxy, used as continuous rate)",
+      "rateSource": "https://fred.stlouisfed.org/data/DGS3MO",
+      "dividendMethod": "trailing four cash distributions divided by contemporaneous spot, as a continuous yield proxy",
+      "dividends": [1.323,1.435,1.233,1.432],
+      "dividendDates": ["2018-09-21","2018-12-21","2019-03-15","2019-06-21"],
+      "dividendSource": "https://chartexchange.com/symbol/nyse-spy/historical/dividends/",
+      "source": "https://historicaloptiondata.com/data-structure/",
+      "options": [
+        {"id":"SPY191220C00300000","type":"call","bid":7.96,"ask":8.06,"reportedIV":0.1443},
+        {"id":"SPY191220P00300000","type":"put","bid":10.45,"ask":10.49,"reportedIV":0.1519}
+      ]
+    },
+    {
+      "underlying": "AAPL", "quoteDate": "2025-03-14", "quoteTimeET": "16:00", "expiry": "2025-04-17",
+      "spot": 213.49, "strike": 230, "rate": 0.0437,
+      "rateNote": "1-month Treasury par yield on quote date used as continuous-rate proxy",
+      "rateSource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=202503&type=daily_treasury_yield_curve",
+      "dividendMethod": "No scheduled regular cash distribution in quote-to-expiry window; zero yield assumption",
+      "dividends": [],
+      "dividendDates": [],
+      "dividendSource": "https://investor.apple.com/dividend-history/",
+      "source": "https://historicaloptiondata.com/data-structure-greeks/",
+      "options": [
+        {"id":"AAPL250417C00230000","type":"call","bid":1.88,"ask":1.93,"reportedIV":0.2709},
+        {"id":"AAPL250417P00230000","type":"put","bid":17.7,"ask":18.0,"reportedIV":0.2794}
+      ]
+    }
+  ]
+}

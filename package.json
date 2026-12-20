@@ -3,6 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "description": "Reproducible European option analytics, American tree valuation, and portfolio stress testing",
-  "scripts": {"test": "node tests.js", "analyze": "node run.js"},
-  "engines": {"node": ">=22"}
+  "scripts": {
+    "test": "node tests.js && node market_checks.js",
+    "analyze": "node run.js",
+    "market": "node market_trial.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
 }

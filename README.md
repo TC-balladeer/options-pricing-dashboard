@@ -9,11 +9,15 @@ A standalone, reproducible options analytics project for European valuation, Ame
   - `npm test` or `node tests.js`: execute 22 checks.
   - `npm run analyze` or `node run.js`: regenerate all CSV/JSON outputs.
 
+## Real-market trial (added)
+
+See the separate **[SPY and AAPL real-market quote trial](MARKET_VALIDATION.md)** for four dated public vendor-format quotes from 2019 and 2025, historical Treasury rate proxies, dividend assumptions, and observed bid–ask comparisons. Run `node market_trial.js`. The trials preserve quote differences and are distinct from the original synthetic portfolio. Actual example contracts can be selected in the dashboard.
+
 ## Research question
 How do spot, volatility, remaining maturity, dividend yield and discount rate affect a derivative's fair value and risk, and how accurately do local Greeks approximate exact scenario P&L? How does early exercise affect American put valuation?
 
 ## Inputs and provenance
-Every contract, implied volatility, position and scenario is **illustrative**. No real security, market quote, observed implied surface or client portfolio is represented.
+The original controlled experiment uses illustrative contracts, volatilities, positions and scenarios. Separately, the market validation supplement uses four public dated quote examples.
 
 Four European calls and puts share the hypothetical underlying INDEX-X at spot 100. Signed quantities are 10, −5, 8 and −3 contracts, each with a multiplier of 100. Baseline rate is 3% annually, dividend yield 1%, expiries range from 0.5 to 1 year, strikes 90–115, and volatility assumptions 23–30%. Full settings are in sample_positions.json. The nine prescribed scenarios in sample_scenarios.json include independent and joint movements in spot, volatility, rates and elapsed time. The dashboard reproduces these default inputs without external requests.
 
@@ -101,3 +105,4 @@ Black–Scholes–Merton assumes a constant volatility, rate and dividend yield,
 
 ## Portfolio-ready description
 Implemented and tested a dependency-free derivatives valuation and risk engine with dividend-adjusted BSM, American/European CRR lattice methods, analytic European Greeks, implied-volatility inversion, signed multi-contract exposure aggregation, and exact versus approximate scenario P&L. Verified 22 analytical and numerical checks across benchmark and synthetic contracts.
+
