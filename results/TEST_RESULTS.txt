@@ -1,23 +1,32 @@
-PASS Standard BSM benchmark: call 10.45058, put 5.57353
-PASS Normal symmetry and midpoint
-PASS Dividend-adjusted put-call parity
-PASS Discounted no-arbitrage bounds
-PASS At expiry: intrinsic value and explicitly undefined Greeks
-PASS Zero vol: discounted deterministic payoff
-PASS Numerical delta agrees with analytic
-PASS Numerical gamma agrees with analytic
-PASS Vega is currency per +1 vol point
-PASS Theta is signed one-calendar-day sensitivity
-PASS Rho is currency per +100 bp
-PASS Implied vol round trips all scenario contracts
-PASS Invalid prices cannot yield implied volatility
-PASS European tree converges to BSM
-PASS American put exhibits early-exercise premium
-PASS Non-dividend American call equals European tree
-PASS American zero-vol tree includes immediate exercise
-PASS Small stress approximation matches exact repricing
-PASS Full stress with time expiry matches payoff
-PASS Portfolio values and signed multipliers reconcile
-PASS Portfolio stress aggregates exact signed position P&L
-PASS Invalid contracts, stress values, mixed underlyings rejected
-22 tests passed.
+test_american_call (test_options.OptionTests.test_american_call) ... ok
+test_american_put (test_options.OptionTests.test_american_put) ... ok
+test_american_zero_vol (test_options.OptionTests.test_american_zero_vol) ... ok
+test_bounds (test_options.OptionTests.test_bounds) ... ok
+test_bsm (test_options.OptionTests.test_bsm) ... ok
+test_delta (test_options.OptionTests.test_delta) ... ok
+test_expiry (test_options.OptionTests.test_expiry) ... ok
+test_expiry_stress (test_options.OptionTests.test_expiry_stress) ... ok
+test_gamma (test_options.OptionTests.test_gamma) ... ok
+test_invalid (test_options.OptionTests.test_invalid) ... ok
+test_invalid_iv (test_options.OptionTests.test_invalid_iv) ... ok
+test_iv (test_options.OptionTests.test_iv) ... ok
+test_normal (test_options.OptionTests.test_normal) ... ok
+test_parity (test_options.OptionTests.test_parity) ... ok
+test_portfolio (test_options.OptionTests.test_portfolio) ... ok
+test_portfolio_stress (test_options.OptionTests.test_portfolio_stress) ... ok
+test_quote_AAPL250417C00230000 (test_options.OptionTests.test_quote_AAPL250417C00230000) ... ok
+test_quote_AAPL250417P00230000 (test_options.OptionTests.test_quote_AAPL250417P00230000) ... ok
+test_quote_SPY191220C00300000 (test_options.OptionTests.test_quote_SPY191220C00300000) ... ok
+test_quote_SPY191220P00300000 (test_options.OptionTests.test_quote_SPY191220P00300000) ... ok
+test_rho (test_options.OptionTests.test_rho) ... ok
+test_small_stress (test_options.OptionTests.test_small_stress) ... ok
+test_theta (test_options.OptionTests.test_theta) ... ok
+test_tree (test_options.OptionTests.test_tree) ... ok
+test_vega (test_options.OptionTests.test_vega) ... ok
+test_zero_vol (test_options.OptionTests.test_zero_vol) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.241s
+
+OK
+

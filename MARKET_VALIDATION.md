@@ -14,7 +14,7 @@ All input values and source URLs are included in market_data/option_quote_exampl
 
 ## Reproduce
 
-Run `node market_trial.js` (or `npm run market`). An optional JSON path can substitute a new set of dated quotes following the same schema. The script compares BSM and a 1,000-step American tree **at vendor-reported IV**, recovers European midpoint implied volatility, compares it with reported IV, and performs a paired call-to-put cross-check using one calibrated volatility. Because this vendor IV may itself be sourced from option prices, that comparison tests model/convention consistency—not independent prediction. The American approximation matters for stock/ETF options, although discrete dividends and exercise conventions are simplified.
+Run `py -3.12 run.py` (or `python3 run.py` on macOS/Linux). Modify the input JSON using the documented schema for other dated quotes. The script compares BSM and a 1,000-step American tree **at vendor-reported IV**, recovers European midpoint implied volatility, compares it with reported IV, and performs a paired call-to-put cross-check using one calibrated volatility. Because this vendor IV may itself be sourced from option prices, that comparison tests model/convention consistency—not independent prediction. The American approximation matters for stock/ETF options, although discrete dividends and exercise conventions are simplified.
 
 ## Outputs and interpretation
 
@@ -25,7 +25,7 @@ Run `node market_trial.js` (or `npm run market`). An optional JSON path can subs
 | AAPL 2025 call | 1.905 | 2.0036 | 2.0038 | 26.5597% | 27.09% |
 | AAPL 2025 put | 17.850 | 17.7401 | 17.9719 | 28.5107% | 27.94% |
 
-Mean absolute error to displayed midpoints is **0.10084** per underlying unit for BSM and **0.10068** for the American tree. Only AAPL put lies inside the bid–ask spread under either model using the reported IV. Differences are retained instead of forced to zero and may reflect rate, dividend, exercise and quote-timing assumptions or differences in provider conventions.
+Mean absolute error to displayed midpoints is **0.100838** per underlying unit for BSM and **0.100676** for the American tree. Only AAPL put lies inside the bid–ask spread under either model using the reported IV. Differences are retained instead of forced to zero and may reflect rate, dividend, exercise and quote-timing assumptions or differences in provider conventions.
 
 For the matched pairs, calibrating volatility on the call alone yields a BSM put price of 9.8024 for SPY versus 10.470 observed midpoint, and 17.4806 for AAPL versus 17.850 observed midpoint. Both fall outside the put spread. The European parity residuals are approximately −0.668 and −0.369, respectively. These are American-style stock/ETF option examples and the continuous dividend approximation can be imperfect, so the residual is a diagnostic rather than a claim of exploitable arbitrage.
 
@@ -34,3 +34,5 @@ The midpoint-fitted volatility is used only for the subsequent hypothetical per-
 ## Scope
 
 A small public example is enough for a transparent initial trial; it is not sufficient for production or trading-performance validation. Dated independent observations, a full licensed option chain, forward/dividend curves, appropriate American/discrete-dividend models, and out-of-sample risk analysis would be needed for a larger empirical study. No raw licensed database or bulk quote chain is included. Only the four publicly displayed examples needed for this case study were transcribed and attributed. The original synthetic portfolio and analytic test suite remain as controlled reproducibility assets.
+
+

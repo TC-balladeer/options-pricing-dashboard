@@ -1,5 +1,0 @@
-PASS SPY191220C00300000 sourced midpoint IV inversion and numerical American valuation
-PASS SPY191220P00300000 sourced midpoint IV inversion and numerical American valuation
-PASS AAPL250417C00230000 sourced midpoint IV inversion and numerical American valuation
-PASS AAPL250417P00230000 sourced midpoint IV inversion and numerical American valuation
-4 historical quote input/calibration checks passed. These checks do not establish prediction accuracy or force vendor IV price agreement.

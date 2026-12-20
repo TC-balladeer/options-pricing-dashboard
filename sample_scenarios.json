@@ -9,3 +9,4 @@
  {"id":"COMBINED_DOWNSIDE","spotPct":-0.15,"volPoints":10,"rateBp":-100,"days":10},
  {"id":"COMBINED_UPSIDE","spotPct":0.15,"volPoints":-5,"rateBp":50,"days":10}
 ]
+
