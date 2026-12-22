@@ -70,6 +70,6 @@ Launch with `py -3.12 dashboard.py` (Windows) or `python3 dashboard.py` (macOS/L
 **Validation:** all 26 tests passed on Python 3.12.10. Dependencies: NumPy and Matplotlib, pinned in requirements.txt.
 
 ## Scope
-The market sample is intentionally small. Rate and continuous-dividend proxies, American exercise and quote timing may cause differences from vendor marks; the observed IV may itself be derived from market prices. There is no portfolio trading or forecast evaluation. Earlier browser/JavaScript versions remain in Git history; Python is the canonical implementation.
+The market sample is intentionally small. Rate and continuous-dividend proxies, American exercise and quote timing may cause differences from vendor marks; the observed IV may itself be derived from market prices. There is no portfolio trading or forecast evaluation.
 
 
